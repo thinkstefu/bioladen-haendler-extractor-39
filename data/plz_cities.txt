@@ -1,0 +1,103 @@
+10117  # Berlin-Mitte
+20095  # Hamburg-Altstadt
+80331  # München Zentrum
+50667  # Köln Altstadt-Nord
+60311  # Frankfurt am Main Zentrum
+70173  # Stuttgart Mitte
+40213  # Düsseldorf Altstadt
+44135  # Dortmund Zentrum
+45127  # Essen Zentrum
+04109  # Leipzig Zentrum
+28195  # Bremen Mitte
+01067  # Dresden Altstadt
+30159  # Hannover Mitte
+90403  # Nürnberg Altstadt
+47051  # Duisburg Innenstadt
+44787  # Bochum Innenstadt
+42103  # Wuppertal Elberfeld
+33602  # Bielefeld Mitte
+53111  # Bonn Zentrum
+48143  # Münster Zentrum
+76133  # Karlsruhe Innenstadt
+68159  # Mannheim Quadrate
+86150  # Augsburg Innenstadt
+65183  # Wiesbaden Mitte
+45879  # Gelsenkirchen Altstadt
+41061  # Mönchengladbach Zentrum
+38100  # Braunschweig Zentrum
+09111  # Chemnitz Zentrum
+24103  # Kiel Zentrum
+52062  # Aachen Mitte
+06108  # Halle (Saale) Zentrum
+39104  # Magdeburg Altstadt
+79098  # Freiburg im Breisgau Altstadt
+47798  # Krefeld Zentrum
+23552  # Lübeck Altstadt
+46045  # Oberhausen Altstadt
+99084  # Erfurt Altstadt
+55116  # Mainz Altstadt
+18055  # Rostock Innenstadt
+34117  # Kassel Mitte
+58095  # Hagen Mitte
+66111  # Saarbrücken Innenstadt
+59065  # Hamm Mitte
+45468  # Mülheim an der Ruhr
+14467  # Potsdam Innenstadt
+67059  # Ludwigshafen am Rhein
+26122  # Oldenburg Innenstadt
+51373  # Leverkusen Wiesdorf
+49074  # Osnabrück Altstadt
+42651  # Solingen Mitte
+69117  # Heidelberg Altstadt
+44623  # Herne Mitte
+41460  # Neuss Zentrum
+64283  # Darmstadt Mitte
+33098  # Paderborn Zentrum
+93047  # Regensburg Altstadt
+85049  # Ingolstadt Altstadt
+97070  # Würzburg Altstadt
+90762  # Fürth Innenstadt
+38440  # Wolfsburg Zentrum
+63065  # Offenbach am Main
+89073  # Ulm Mitte
+74072  # Heilbronn Innenstadt
+75172  # Pforzheim Zentrum
+37073  # Göttingen Innenstadt
+46236  # Bottrop Stadtmitte
+72764  # Reutlingen Zentrum
+56068  # Koblenz Altstadt
+27568  # Bremerhaven Mitte
+42853  # Remscheid Zentrum
+45657  # Recklinghausen Innenstadt
+51465  # Bergisch Gladbach
+07743  # Jena Zentrum
+54290  # Trier Innenstadt
+47441  # Moers Zentrum
+38226  # Salzgitter Lebenstedt
+57072  # Siegen Oberstadt
+31134  # Hildesheim Innenstadt
+03046  # Cottbus Zentrum
+67655  # Kaiserslautern Innenstadt
+33330  # Gütersloh Innenstadt
+58452  # Witten Innenstadt
+07545  # Gera Innenstadt
+58636  # Iserlohn Zentrum
+08056  # Zwickau Zentrum
+19053  # Schwerin Altstadt
+52349  # Düren Zentrum
+73728  # Esslingen am Neckar
+40878  # Ratingen Zentrum
+63450  # Hanau Innenstadt
+45768  # Marl Zentrum
+72070  # Tübingen Altstadt
+24937  # Flensburg Innenstadt
+78050  # Villingen-Schwenningen
+78462  # Konstanz Altstadt
+06844  # Dessau-Roßlau
+96047  # Bamberg Altstadt
+95444  # Bayreuth Innenstadt
+21335  # Lüneburg Altstadt
+84028  # Landshut Altstadt
+63739  # Aschaffenburg Innenstadt
+73430  # Aalen Innenstadt
+87435  # Kempten (Allgäu)
